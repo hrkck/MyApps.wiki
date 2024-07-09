@@ -16,4 +16,15 @@ MyApps uses GunDB in the backend. [GunDB](https://gun.eco/) is a decentralized g
 
 Upon entering MyApps, you are automatically assigned a username and password. See "Settings" to see the details. Alternatively, you can simply write a new username and password and "register" a new user. You can also login from other devices to enjoy the sync features. Users are also managed by GunDB, thanks to its encryption module called [SEA](https://gun.eco/docs/SEA). 
 
+MyApps is being developed with speed and offline user experience in mind. In any computer or network, it should load extremely fast. I try to keep the size of the entire project as low as possible, and as dependency free as possible. It is essentially a "Static" website.
+
+I am coding it in Svelte 4. I really enjoyed using Svelte's features in this project. The fact that Svelte is a  _compiler_ and not a front-end framework makes it a perfect fit for my project. Afterall I am designing a "static" PWA and Svelte builds me a static HTML CSS and JS bundle. And of course, thanks to its 'reactivity' features, it allows me to create a very interactive PWA.
+
+Currently MyApps only exists under the URL "hakkisapps.labb.top". That's my name, "Hakki's Apps". I will soon buy a new domain name for it. I built MyApps, so I called it MyApps. Since it is licensed under AGPL, it is also yours, so you can call it MyApps as well.
+
+The idea of MyApps struck my mind as follows: I had several different, unrelated App ideas to build. I had questions in my mind about compatibility between different phones, computers and so on. I had questions about the design and code of each App idea. Then I thought to myself: Can't I build it all together? What kind of a User Interface must I come up with to accommodate such an endearing goal? The goal of creating many apps all in once place?
+
+Ideas gave birth to other ideas, and I have finally settled with the idea of creating instances of Apps in a 2D infinite area, with full Offline capability and syncing capability. I am huge fan of self-hosting backendless apps. So I quickly discovered GunDB, and I must say, it is MORE than I could ever ask for. It is a truly fantastic piece of technology and it is what allowed me to lay the foundations of MyApps.
+
+
 
