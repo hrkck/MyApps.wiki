@@ -20,7 +20,7 @@ MyApps is being developed with speed and offline user experience in mind. In any
 
 I am coding it in Svelte 4. I really enjoyed using Svelte's features in this project. The fact that Svelte is a  _compiler_ and not a front-end framework makes it a perfect fit for my project. Afterall I am designing a "static" PWA and Svelte builds me a static HTML CSS and JS bundle. And of course, thanks to its 'reactivity' features, it allows me to create a very interactive PWA.
 
-Currently MyApps only exists under the URL "hakkisapps.labb.top". That's my name, "Hakki's Apps". I will soon buy a new domain name for it. I built MyApps, so I called it MyApps. Since it is licensed under AGPL, it is also yours, so you can call it MyApps as well.
+Currently MyApps only exists under the URL "hakkisapps.labb.top". That's my name, "Hakki's Apps", a temporary name for the project. I will soon buy a new domain name for it. I built MyApps, so I called it MyApps. Since it is licensed under AGPL, it is also yours, so you can call it MyApps as well.
 
 The idea of MyApps struck my mind as follows: I had several different, unrelated App ideas to build. I had questions in my mind about compatibility between different phones, computers and so on. I had questions about the design and code of each App idea. Then I thought to myself: Can't I build it all together? What kind of a User Interface must I come up with to accommodate such an endearing goal? The goal of creating many apps all in once place?
 
