@@ -26,5 +26,15 @@ The idea of MyApps struck my mind as follows: I had several different, unrelated
 
 Ideas gave birth to other ideas, and I have finally settled with the idea of creating instances of Apps in a 2D infinite area, with full Offline capability and syncing capability. I am huge fan of self-hosting backendless apps. So I quickly discovered GunDB, and I must say, it is MORE than I could ever ask for. It is a truly fantastic piece of technology and it is what allowed me to lay the foundations of MyApps.
 
+So far, I have written 3 Apps in MyApps. The image reference tool, the most important App to me at the moment, allows you to organize bunch of images in one place, so you can look at them. If you have done 2D or 3D art, I don't need to explain you why such a simple app is useful. It allows you to quickly get inspiration from your image board and organize your references. The initial goal in my mind was to record Blender Tutorials with [PureRef](https://www.pureref.com/). Now PureRef is a very good piece of software but I realized it was closed sourced and it is a desktop app too. I sometimes have difficulties obtaining it on my Archlinux distro. So making an open source image reference app was one of my ideas. But I have managed to go further: I have built foundations of MyApps and also wrote an image reference app in it. Soon I am planning to begin my Blender Tutorials where I use this Image Reference Tool.
+
+Everything in this project is very new! Expect very wild changes. If you would like to save me from my own mess, and help me out, Please Don't Hesitate To Do So.
+
+You can find more information about me from my personal blog: [https://ideasofhakki.com](https://ideasofhakki.com)
+
+Until then, take care!
+
+- Hakki
+
 
 
