@@ -6,6 +6,8 @@ MyApps is in its infancy and it needs your help! In the software project lifecyc
 
 MyApps is designed to be a PWA, with many individual apps in it. It is in a way an "app of apps".
 
+MyApps is a "situational software", but it is designed to be everything for everyone. However it is exactly what it needs to be for any given person, not more. As of September 2024, it is a note taking app and a reference image management app. 
+
 It features an 2D infinite pannable space (like Figma or Miro). Inside this 2D space, you can right click to open the context menu. Then, you can add "Apps".
 
 Each added App is a unique instance and has its own data. You can spawn many instances of the same app (i.e. many text apps). You can drag and resize the apps in any way you want.
